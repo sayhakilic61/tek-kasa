@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Pazaryeri satıcısı için tek ekran: sipariş, fatura taslağı, iade belgesi, KDV ve gerçek kâr.">
+<title>Tek Kasa</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header><div class="in"><h1>Tek Kasa</h1><nav id="nav" aria-label="Bölümler"></nav></div></header>
+<p id="serit" class="in"></p>
+<main id="ana" class="in" tabindex="-1"></main>
+<div id="bildir" popover="manual" role="status" aria-live="polite"></div>
+<dialog id="kutu"></dialog>
+<script src="src/cekirdek.js"></script>
+<script src="src/baglanti.js"></script>
+<script src="src/ornek.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
